@@ -54,3 +54,15 @@ Navigate to the _Sound_ tab
 Uncheck _Allow In-Game Music_ (the second checkbox from the top)
 
 ![](https://github.com/TypicalFooBar/Rise_of_Music/blob/master/Doc/Images/turn-off3.png)
+
+Click _OK_
+
+# Changing the Music Volume
+
+Rise of Music makes use of the music volume slider inside of Rise of Nations.  This is really convenient for tweaking the volume of the background music while inside the game.  This is located in _Options_ on the _Sound_ tab.  You can see the _Music Volume_ slider below (the second of the 3 sliders).  This slider also affects the volume of the Main Menu Music.
+
+![](https://github.com/TypicalFooBar/Rise_of_Music/blob/master/Doc/Images/turn-off3.png)
+
+When changing the volume in game, you **must** click _OK_ before you will notice a change in the volume (unless you are on the main menu, in which case you will notice it instantly).  When in a match, it may take up to one second before the volume changes.
+
+Tweaking the volume by little amounts is not always noticeable.  If you make a big change (like from 100% down to 25%) you should be able to hear that the background music volume changes.  Again, you **must** click _OK_ before the music volume will be changed.
