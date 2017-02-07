@@ -25,7 +25,7 @@ You should now see `Rise of Music` in your Steam Library
 ![](https://github.com/TypicalFooBar/Rise_of_Music/blob/master/Doc/Images/success.png)
 
 # Running Rise of Music
-Start the Rise of Music program.  If you’ve added it to your steam library, you may start Rise of Music just like any other Steam game with the PLAY button.
+Start the Rise of Music program.  If you’ve added it to your steam library, you may start Rise of Music just like any other Steam game with the _PLAY_ button.
 
 ![](https://github.com/TypicalFooBar/Rise_of_Music/blob/master/Doc/Images/play.png)
 
@@ -37,4 +37,20 @@ All that you need to do here is select the color you will play as by typing the 
 
 ![](https://github.com/TypicalFooBar/Rise_of_Music/blob/master/Doc/Images/output2.png)
 
-At this point you are ready to play Rise of Nations while using Rise of Music as your background audio engine.
+At this point Rise of Music is ready to be used as your background audio engine. The next steps will be in the Rise of Nations game.
+
+# Turning off In-Game Music
+
+You must turn off in-game music; if you don’t, you will hear the music from the game and the music from Rise of Music. Follow these steps to turn off in-game music:
+
+From the Main Menu click on _Options & Profiles_
+
+![](https://github.com/TypicalFooBar/Rise_of_Music/blob/master/Doc/Images/turn-off1.png)
+
+Navigate to the _Sound_ tab
+
+![](https://github.com/TypicalFooBar/Rise_of_Music/blob/master/Doc/Images/turn-off2.png)
+
+Uncheck _Allow In-Game Music_ (the second checkbox from the top)
+
+![](https://github.com/TypicalFooBar/Rise_of_Music/blob/master/Doc/Images/turn-off3.png)
