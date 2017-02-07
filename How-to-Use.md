@@ -79,14 +79,14 @@ By default, Rise of Music will use the original audio files when playing backgro
 * `C:\Users\<YOUR-USERNAME>\AppData\Roaming\microsoft games\rise of nations\Rise_of_Music\`
   * `current_game\`
     * `players\`
-      * `1`
-      * `2`
-      * `3`
-      * `4`
-      * `5`
-      * `6`
-      * `7`
-      * `8`
+      * `1\`
+      * `2\`
+      * `3\`
+      * `4\`
+      * `5\`
+      * `6\`
+      * `7\`
+      * `8\`
     * `current_game.xml`
   * `sounds\`
     * `tracks\`
@@ -96,3 +96,9 @@ By default, Rise of Music will use the original audio files when playing backgro
       * `lose\`
       * `win\`
   * `config.xml`
+
+At the top of the directory you see there is a `config.xml` file; this file contains an XML node called `<USE_CUSTOM_SOUNDTRACK>`, which is initially set to `False`.  If you change the text to read `True`, then instead of using the original files for the background music during a game of Rise of Nations, the executable will use MP3 or WAV files that are placed in the different music mood directories located at `Rise_of_Music\sounds\tracks\`.
+
+For example, when starting a new round of Rise of Nations, the music mood is set to _economic_ in Rise of Music.  Instead of playing one of the pre-defined economic audio files from the original soundtrack, it will play a random audio file from the `Rise_of_Music\sounds\tracks\economic\` directory.  Let’s say that after a few minutes of gameplay you begin fighting and winning a battle; at this point the music will play random audio files from the `Rise_of_Music\sounds\tracks\battle_victory\` directory.
+
+It can be fun to have your own music played at the different sections of the game where the music mood changes.  I personally use this to play the HD version of the original soundtrack, instead of the 178Kbps audio files that are shipped with the game.  If you want to switch back to using the original soundtrack, simply change the `True` back to `False` in `config.xml`.
