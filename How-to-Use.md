@@ -79,7 +79,7 @@ By default, Rise of Music attempts to locate the music in the Rise of Nations di
 * 32-bit: `C:\Program Files\Steam\SteamApps\common\Rise of Nations\sounds\tracks\`
 * 64-bit: `C:\Program Files (x86)\Steam\SteamApps\common\Rise of Nations\sounds\tracks\`
 
-If you have your `Steam` directory in another location, you can edit the `C:\Program Files (x86)\Steam\steamapps\workshop\content\287450\426601899\scenario\Scripts\Rise_of_Music\Rise of Music.exe.config` file. That file should look like this:
+If you have your `Steam` directory in another location, you can edit the `C:\Program Files (x86)\Steam\steamapps\workshop\content\287450\426601899\scenario\Scripts\Rise_of_Music\Rise of Music.exe.config` file to let Rise of Music know where to look for the Rise of Nations soundtrack. That file should look like this:
 
 ```
 <?xml version="1.0" encoding="utf-8" ?>
