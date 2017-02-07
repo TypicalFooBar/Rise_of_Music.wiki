@@ -75,7 +75,7 @@ In order for Rise of Music to work, you must run the executable **and** use the 
 
 # Non-default Steam Library Installation Location
 
-By default, Rise of Music attempts to find locate the music in the Rise of Nations directory at one of the following locations:
+By default, Rise of Music attempts to locate the music in the Rise of Nations directory at one of the following locations:
 * 32-bit: `C:\Program Files\Steam\SteamApps\common\Rise of Nations\sounds\tracks\`
 * 64-bit: `C:\Program Files (x86)\Steam\SteamApps\common\Rise of Nations\sounds\tracks\`
 
