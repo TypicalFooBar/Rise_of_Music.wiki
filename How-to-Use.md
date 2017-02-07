@@ -66,3 +66,33 @@ Rise of Music makes use of the music volume slider inside of Rise of Nations.  T
 When changing the volume in game, you **must** click _OK_ before you will notice a change in the volume (unless you are on the main menu, in which case you will notice it instantly).  When in a match, it may take up to one second before the volume changes.
 
 Tweaking the volume by little amounts is not always noticeable.  If you make a big change (like from 100% down to 25%) you should be able to hear that the background music volume changes.  Again, you **must** click _OK_ before the music volume will be changed.
+
+# Selecting the Rise_of_Music.bhs in a Lobby
+
+In order for Rise of Music to work, you must run the executable **and** use the script during the game.  The script can be found in _Script_ drop-down list.
+
+![](https://github.com/TypicalFooBar/Rise_of_Music/blob/master/Doc/Images/select-script.png)
+
+# Music Mood Directories
+
+By default, Rise of Music will use the original audio files when playing background music for the different music moods (economic, battle_victory, battle_defeat), but you can also use your own custom music, if you’d rather. After you run Rise of Music for the first time, you should see the following directory structure:
+* `C:\Users\<YOUR-USERNAME>\AppData\Roaming\microsoft games\rise of nations\Rise_of_Music\`
+  * `current_game\`
+    * `players\`
+      * `1`
+      * `2`
+      * `3`
+      * `4`
+      * `5`
+      * `6`
+      * `7`
+      * `8`
+    * `current_game.xml`
+  * `sounds\`
+    * `tracks\`
+      * `battle_defeat\`
+      * `battle_victory\`
+      * `economic\`
+      * `lose\`
+      * `win\`
+  * `config.xml`
