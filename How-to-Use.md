@@ -14,3 +14,10 @@ I like to have the `Rise of Music.exe` in my Steam library for easy access.  The
 1. Now, click _ADD SELECTED PROGRAMS_
 1. You should now see `Rise of Music` in your Steam Library
  1. ![](https://github.com/TypicalFooBar/Rise_of_Music/blob/master/Doc/Images/success.png)
+
+# Running Rise of Music
+Start the Rise of Music program.  If you’ve added it to your steam library, you may start Rise of Music just like any other Steam game with the PLAY button.
+![](https://github.com/TypicalFooBar/Rise_of_Music/blob/master/Doc/Images/play.png)
+
+Rise of Music should look similar to this:
+![](https://github.com/TypicalFooBar/Rise_of_Music/blob/master/Doc/Images/output.png)
