@@ -101,12 +101,13 @@ If you have your `Steam` directory in another location, you can edit the `C:\Pro
 </configuration>
 ```
 
-Towards the end of the file you should see the line: `<add key="steamLibraryPrefix" value="" />`. If you had your `Steam` directory installed on `E:\Steam`, then you would replace that line with this
+Towards the end of the file you should see the line: `<add key="steamLibraryPrefix" value="" />`. If you had your `Steam` directory installed on `E:\Steam`, then you would replace that line with this:
+
 ```
 <add key="steamLibraryPrefix" value="E:\Steam" />
 ```
 
-This tells Rise of Music where to look for your steam games and ultimately the correct locations of the soundtrack that comes with Rise of Nations.
+This tells Rise of Music where to look for your steam games and ultimately the correct location of the soundtrack that comes with Rise of Nations.
 
 # Music Mood Directories
 
