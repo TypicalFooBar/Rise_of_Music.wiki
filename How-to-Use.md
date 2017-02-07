@@ -73,6 +73,41 @@ In order for Rise of Music to work, you must run the executable **and** use the 
 
 ![](https://github.com/TypicalFooBar/Rise_of_Music/blob/master/Doc/Images/select-script.png)
 
+# Non-default Steam Library Installation Location
+
+By default, Rise of Music attempts to find locate the music in the Rise of Nations directory at one of the following locations:
+* 32-bit: `C:\Program Files\Steam\SteamApps\common\Rise of Nations\sounds\tracks\`
+* 64-bit: `C:\Program Files (x86)\Steam\SteamApps\common\Rise of Nations\sounds\tracks\`
+
+If you have your `Steam` directory in another location, you can edit the `C:\Program Files (x86)\Steam\steamapps\workshop\content\287450\426601899\scenario\Scripts\Rise_of_Music\Rise of Music.exe.config` file. That file should look like this:
+
+```
+<?xml version="1.0" encoding="utf-8" ?>
+<configuration>
+    <startup> 
+        <supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.5" />
+    </startup>
+
+    <appSettings>
+      <!--
+      Input Steam Library Directory (Prefix) between "" (the quote),
+      leaving it empty will choose the default location
+      e.g.
+      <add key="steamLibraryPrefix" value="D:\SteamLibrary\" />
+      <add key="steamLibraryPrefix" value="E:\SteamLibrary" />
+      -->
+      <add key="steamLibraryPrefix" value="" />
+    </appSettings>
+</configuration>
+```
+
+Towards the end of the file you should see the line: `<add key="steamLibraryPrefix" value="" />`. If you had your `Steam` directory installed on `E:\Steam`, then you would replace that line with this
+```
+<add key="steamLibraryPrefix" value="E:\Steam" />
+```
+
+This tells Rise of Music where to look for your steam games and ultimately the correct locations of the soundtrack that comes with Rise of Nations.
+
 # Music Mood Directories
 
 By default, Rise of Music will use the original audio files when playing background music for the different music moods (economic, battle_victory, battle_defeat), but you can also use your own custom music, if you’d rather. After you run Rise of Music for the first time, you should see the following directory structure:
