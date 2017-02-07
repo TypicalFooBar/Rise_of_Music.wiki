@@ -4,4 +4,12 @@ The Rise of Music executable should be started before you start Rise of Nations 
 Importing Rise of Music into Steam Library as Non-Steam Game
 
 I like to have the `Rise of Music.exe` in my Steam library for easy access.  The following instructions should help you achieve this:
-* At the top of Steam click Games and then select Add a Non-Steam Game to My Library…
+1. At the top of Steam click Games and then select _Add a Non-Steam Game to My Library…_
+ 1. ![](https://github.com/TypicalFooBar/Rise_of_Music/blob/master/Doc/Images/games-add-non-steam-game.png)
+1. Click _BROWSE..._
+ 1. ![](https://github.com/TypicalFooBar/Rise_of_Music/blob/master/Doc/Images/click-browse.png)
+1. Navigate to the `Rise of Music` directory, select `Rise of Music.exe` and click _Open_
+ 1. ![](https://github.com/TypicalFooBar/Rise_of_Music/blob/master/Doc/Images/select-rise-of-music-click-open.png)
+1. Now, click _ADD SELECTED PROGRAMS_
+1. You should now see `Rise of Music` in your Steam Library
+ 1. ![](https://github.com/TypicalFooBar/Rise_of_Music/blob/master/Doc/Images/success.png)
