@@ -11,6 +11,7 @@ Once Rise of Music is installed on your machine (Steam should do this for you) y
  * `LICENSE`
  * `README.md`
  * `Rise of Music.exe`
+ * `Rise of Music.exe.config`
  * `Rise_of_Music.bhs`
  * `Rise_of_Music.bhs.bak`
  * `rise-of-music.ico`
